@@ -1,0 +1,8 @@
+[project]
+name = "email-triage-agent"
+version = "0.1.0"
+description = "Sorts an inbox into Needs attention / Good to note / Marketing with Claude, and learns from feedback."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

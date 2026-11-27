@@ -1,0 +1,8 @@
+anthropic>=1.0
+pydantic>=2.7
+pyyaml>=6.0
+# Gmail source (optional)
+google-api-python-client>=2.0
+google-auth-oauthlib>=1.2
+# Tests
+pytest>=8.0

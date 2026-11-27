@@ -1,0 +1,6 @@
+# Copy to config.yaml and adjust.
+model: claude-opus-5-5     # any current Claude model id
+effort: low                # sorting is simple; raise to medium if sorting quality drops
+lookback_hours: 24         # how far back to read when using --source gmail
+sample_file: data/sample_inbox.json
+state_file: state.json     # open items + learned rules (git-ignored)
