@@ -3,7 +3,7 @@
 An AI agent that reads an inbox twice a day and turns it into a short brief:
 **🔴 Needs attention · 🟡 Good to note · ⚪ Marketing**. It carries unresolved items forward until they're handled, and learns new sorting rules from plain-English feedback.
 
-![tests](https://github.com/OWNER/email-triage-agent/actions/workflows/ci.yml/badge.svg)
+![tests](https://github.com/mkamenos3/email-triage-agent/actions/workflows/ci.yml/badge.svg)
 
 ## The problem
 A busy professional gets 30–60 emails a day. Most are promotions, receipts and notifications, and the few that matter (an offer waiting on a reply, a verification deadline, a full mailbox) get buried. Scanning the whole inbox to find them takes 20–30 minutes a day, and things still slip.
